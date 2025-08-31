@@ -4,11 +4,107 @@ body{
     background-color: #E2E8F0;
 }
 .container{
-    height: 100vh;
-    width: 100vw;
     display: grid;
-    grid-template-columns: 1fr 4fr;
+    grid-template-columns: 1fr 5fr;
 }
 .sidebar{
     background-color: #1992D4;
+    color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.sidebar > ul{
+    list-style: none;
+    padding: 0;
+}
+.sidebar > ul > li{
+    margin-right: auto;
+}
+.sidebar > ul > li > .sidebar-logo{
+    height: 1.5em;
+}
+.main-content{
+    display: grid;
+    grid-template-rows: 1fr 5fr;
+    
+}
+.heading{
+    background-color: white;
+    display: grid;
+    grid-template-rows: 1fr 1.8fr;
+    box-sizing: border-box;
+    padding: 0 1.5em;
+
+}
+.head-upper{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    margin-top: 0.1em;
+    
+}
+.searching{
+    display: flex;
+    align-items: center;
+}
+.searching > label{
+    
+}
+.searching > label > img{
+    height: 1.5em;
+}
+.searching > input{
+    border-radius: 1em;
+    width: 60%;
+    border: none;
+    background-color: #E2E8F0;
+}
+.information{
+    display: flex;
+    margin-left: auto;
+}
+.information > img{
+    height: 1.5em;
+}
+.head-lower{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    
+    height: 80px;
+}
+.admin-name{
+    display: grid;
+    grid-template-columns: 60px 100px;
+    align-items: center;
+}
+.admin-name > img{
+    height: 3em;
+    grid-row: 1/3;
+}
+.admin-name > p, h3{
+    margin: 0;
+    margin-left: 5px;
+}
+.admin-name > h3{
+    margin-top: -15px;
+}
+.contents{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+        padding: 0 1.5em;
+}
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+.card{
+    margin: 1rem;
+}
+.card > p{
+
+}
+.sidebar-2{
+    display: flex;
+    flex-direction: column;
 }
